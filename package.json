@@ -2,7 +2,7 @@
   "name": "weatherapp",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://palak143.github.io/weatherapp",
+  "homepage": "https://palak143.github.io/WeatherApp",
 
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
